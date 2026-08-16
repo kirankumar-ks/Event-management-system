@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Event Manager</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎪</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header id="site-nav"></header>
+
+  <main>
+    <div class="container dash-wrap">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="side-user">
+          <div id="sideAvatar" class="avatar" style="width:40px;height:40px">?</div>
+          <div style="min-width:0">
+            <div style="color:#fff;font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" id="sideUserName">...</div>
+            <small id="sideUserRole" style="color:#94a3b8;text-transform:uppercase;font-size:11px;letter-spacing:.5px"></small>
+          </div>
+        </div>
+        <nav id="sideNav" class="side-nav"></nav>
+      </aside>
+
+      <!-- Content -->
+      <section id="dashContent"></section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

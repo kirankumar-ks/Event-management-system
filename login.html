@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Event Manager</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎪</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header id="site-nav"></header>
+
+  <main>
+    <div class="auth-wrap">
+      <div class="card auth-card">
+        <h1>Welcome back 👋</h1>
+        <p>Login to your Event Manager account</p>
+
+        <form onsubmit="submitLogin(event)" novalidate>
+          <div class="form-group">
+            <label>Role</label>
+            <select id="loginRole" class="form-control">
+              <option value="">Select role (auto-fills demo login)</option>
+              <option value="ADMIN">Admin</option>
+              <option value="ORGANIZER">Organizer</option>
+              <option value="USER">Participant</option>
+            </select>
+            <div class="form-hint">Picking a role fills in the matching demo account.</div>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <div class="input-icon-wrap">
+              <span class="ico">📧</span>
+              <input id="email" type="email" class="form-control" placeholder="you@example.com" autocomplete="email">
+            </div>
+            <div class="form-error"></div>
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <div class="input-icon-wrap">
+              <span class="ico">🔒</span>
+              <input id="password" type="password" class="form-control" placeholder="••••••••" autocomplete="current-password">
+            </div>
+            <div class="form-error"></div>
+          </div>
+          <div class="form-actions">
+            <button id="loginBtn" type="submit" class="btn btn-primary btn-lg btn-block">
+              <span class="btn-loader"></span><span class="btn-label">Login</span>
+            </button>
+            <a href="index.html" style="text-align:center;font-size:13.5px">Forgot password? (Contact administrator)</a>
+          </div>
+        </form>
+
+        <p class="auth-alt">Don't have an account? <a href="register.html"><b>Register here</b></a></p>
+
+        <div class="card" style="background:#f8fafc;border:1px solid var(--border);padding:14px;margin-top:18px">
+          <small style="color:#64748b"><b>Demo accounts:</b><br>
+            Admin: admin@ems.com / Admin@123<br>
+            Organizer: sarah@ems.com / Organizer@123<br>
+            User: john@ems.com / User@123</small>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

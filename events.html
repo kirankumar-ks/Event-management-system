@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Events - Event Manager</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎪</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header id="site-nav"></header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Explore</div>
+            <h2>Browse Events</h2>
+            <p id="resultCount">Search and filter through available events</p>
+          </div>
+        </div>
+
+        <!-- Toolbar: search + filter -->
+        <div class="toolbar">
+          <div class="search-box">
+            <span class="ico">🔍</span>
+            <input id="searchInput" class="form-control" type="text" placeholder="Search events by name..."
+                   onkeydown="if(event.key==='Enter') loadEvents()">
+          </div>
+          <select id="filterCategory" class="form-control" style="width:200px" onchange="loadEvents()">
+            <option value="">All Categories</option>
+          </select>
+          <button class="btn btn-primary" onclick="loadEvents()">Search</button>
+          <button class="btn btn-outline" onclick="resetFilters()">Reset</button>
+        </div>
+
+        <div id="eventsGrid" class="event-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>
